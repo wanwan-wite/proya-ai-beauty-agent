@@ -1,0 +1,477 @@
+[
+  {
+    "product_id": "PROYA_RUBY_SERUM_01",
+    "brand": "珀莱雅",
+    "series": "红宝石系列",
+    "name": "珀莱雅红宝石精华2.0",
+    "category": "精华",
+    "price": 349,
+    "spec": "30ml",
+    "core_ingredients": [
+      "六重胜肽",
+      "超分子维A醇",
+      "麦角硫因",
+      "脱羧肌肽"
+    ],
+    "key_effects": [
+      "淡纹紧致",
+      "抗初老",
+      "提亮肤色",
+      "细腻毛孔"
+    ],
+    "suitable_skin": [
+      "混油皮",
+      "中性皮",
+      "干皮"
+    ],
+    "cautions": [
+      "敏感肌需建立耐受",
+      "孕妇慎用A醇",
+      "建议夜间使用"
+    ],
+    "usage": "每晚洁面后，取2-3滴涂抹于面部，配合按摩至吸收",
+    "texture": "轻薄乳液质地，易推开，吸收快",
+    "rating": 4.7,
+    "review_count": 120000,
+    "best_for": "25-35岁有抗初老需求的用户",
+    "competitors": [
+      "兰蔻小黑瓶",
+      "雅诗兰黛小棕瓶",
+      "OLAY超A瓶"
+    ]
+  },
+  {
+    "product_id": "PROYA_RUBY_EYE_01",
+    "brand": "珀莱雅",
+    "series": "红宝石系列",
+    "name": "珀莱雅红宝石眼霜2.0",
+    "category": "眼霜",
+    "price": 289,
+    "spec": "20g",
+    "core_ingredients": [
+      "六重胜肽",
+      "超分子维A醇",
+      "咖啡因",
+      "玻色因"
+    ],
+    "key_effects": [
+      "淡化细纹",
+      "紧致眼周",
+      "消除浮肿",
+      "改善黑眼圈"
+    ],
+    "suitable_skin": [
+      "所有肤质",
+      "眼周干燥",
+      "有细纹"
+    ],
+    "cautions": [
+      "避免入眼",
+      "敏感肌建议先耳后测试"
+    ],
+    "usage": "早晚洁面后，取米粒大小点涂于眼周，轻轻按摩至吸收",
+    "texture": "乳霜质地，滋润不油腻",
+    "rating": 4.6,
+    "review_count": 85000,
+    "best_for": "有眼周细纹、黑眼圈困扰的用户",
+    "competitors": [
+      "雅诗兰黛小棕瓶眼霜",
+      "兰蔻发光眼霜",
+      "欧莱雅紫熨斗"
+    ]
+  },
+  {
+    "product_id": "PROYA_RUBY_CREAM_01",
+    "brand": "珀莱雅",
+    "series": "红宝石系列",
+    "name": "珀莱雅红宝石面霜（轻盈版）",
+    "category": "面霜",
+    "price": 329,
+    "spec": "50g",
+    "core_ingredients": [
+      "六重胜肽",
+      "超分子维A醇",
+      "神经酰胺",
+      "角鲨烷"
+    ],
+    "key_effects": [
+      "深层滋润",
+      "紧致轮廓",
+      "修护屏障",
+      "淡化细纹"
+    ],
+    "suitable_skin": [
+      "混油皮",
+      "中性皮"
+    ],
+    "cautions": [
+      "轻盈版适合春夏/油皮，滋润版适合秋冬/干皮"
+    ],
+    "usage": "精华后取适量涂抹于面部和颈部，轻轻按压至吸收",
+    "texture": "冰淇淋质地，清爽不黏腻",
+    "rating": 4.8,
+    "review_count": 95000,
+    "best_for": "追求抗老同时不喜欢厚重肤感的用户",
+    "competitors": [
+      "SK-II大红瓶",
+      "兰蔻菁纯面霜",
+      "欧莱雅小蜜罐"
+    ]
+  },
+  {
+    "product_id": "PROYA_DUAL_SERUM_01",
+    "brand": "珀莱雅",
+    "series": "双抗系列",
+    "name": "珀莱雅双抗精华3.0",
+    "category": "精华",
+    "price": 329,
+    "spec": "30ml",
+    "core_ingredients": [
+      "麦角硫因",
+      "虾青素",
+      "VC衍生物",
+      "烟酰胺",
+      "肌肽"
+    ],
+    "key_effects": [
+      "抗氧化",
+      "抗糖化",
+      "提亮肤色",
+      "改善暗沉"
+    ],
+    "suitable_skin": [
+      "所有肤质",
+      "暗沉肌",
+      "熬夜肌"
+    ],
+    "cautions": [
+      "早晚均可使用",
+      "白天使用需配合防晒"
+    ],
+    "usage": "早晚洁面后，取2-3滴涂抹于面部，可叠加其他精华",
+    "texture": "水感质地，清爽好吸收",
+    "rating": 4.8,
+    "review_count": 200000,
+    "best_for": "肤色暗沉、经常熬夜、需要抗氧化的用户",
+    "competitors": [
+      "修丽可CE精华",
+      "倩碧VC精华",
+      "OLAY小白瓶"
+    ]
+  },
+  {
+    "product_id": "PROYA_DUAL_WATER_01",
+    "brand": "珀莱雅",
+    "series": "双抗系列",
+    "name": "珀莱雅双抗水",
+    "category": "化妆水",
+    "price": 189,
+    "spec": "160ml",
+    "core_ingredients": [
+      "麦角硫因",
+      "虾青素",
+      "透明质酸",
+      "烟酰胺"
+    ],
+    "key_effects": [
+      "补水保湿",
+      "提亮肤色",
+      "抗氧化",
+      "细腻肌肤"
+    ],
+    "suitable_skin": [
+      "所有肤质",
+      "暗沉肌"
+    ],
+    "cautions": [
+      "可作为精华前打底"
+    ],
+    "usage": "洁面后取适量于化妆棉或掌心，轻拍至面部吸收",
+    "texture": "清爽水状，不黏腻",
+    "rating": 4.5,
+    "review_count": 60000,
+    "best_for": "需要基础保湿+提亮双重功效的用户",
+    "competitors": [
+      "SK-II神仙水",
+      "兰蔻粉水",
+      "雅诗兰黛樱花水"
+    ]
+  },
+  {
+    "product_id": "PROYA_DUAL_EMULSION_01",
+    "brand": "珀莱雅",
+    "series": "双抗系列",
+    "name": "珀莱雅双抗乳液",
+    "category": "乳液",
+    "price": 219,
+    "spec": "120ml",
+    "core_ingredients": [
+      "麦角硫因",
+      "虾青素",
+      "神经酰胺",
+      "角鲨烷"
+    ],
+    "key_effects": [
+      "保湿锁水",
+      "抗氧化",
+      "修护屏障",
+      "提亮肤色"
+    ],
+    "suitable_skin": [
+      "混油皮",
+      "中性皮",
+      "油皮"
+    ],
+    "cautions": [
+      "油皮夏季可单独使用，干皮建议叠加面霜"
+    ],
+    "usage": "精华后取适量涂抹于面部，轻轻按摩至吸收",
+    "texture": "轻薄乳液，水润不油腻",
+    "rating": 4.6,
+    "review_count": 45000,
+    "best_for": "追求清爽保湿+抗氧化的用户",
+    "competitors": [
+      "倩碧黄油",
+      "黛珂牛油果乳液",
+      "悦木之源菌菇乳"
+    ]
+  },
+  {
+    "product_id": "PROYA_OCEAN_WATER_01",
+    "brand": "珀莱雅",
+    "series": "水漾芯肌系列",
+    "name": "珀莱雅水漾芯肌透润水",
+    "category": "化妆水",
+    "price": 159,
+    "spec": "150ml",
+    "core_ingredients": [
+      "深海巨藻提取物",
+      "透明质酸",
+      "泛醇",
+      "甘油"
+    ],
+    "key_effects": [
+      "深层补水",
+      "持久保湿",
+      "舒缓肌肤",
+      "改善干燥"
+    ],
+    "suitable_skin": [
+      "干皮",
+      "混干皮",
+      "敏感肌"
+    ],
+    "cautions": [
+      "成分温和，敏感肌可用"
+    ],
+    "usage": "洁面后取适量轻拍面部，可湿敷加强补水效果",
+    "texture": "微润水状，清爽保湿",
+    "rating": 4.4,
+    "review_count": 38000,
+    "best_for": "干燥缺水、追求基础保湿的用户",
+    "competitors": [
+      "科颜氏高保湿水",
+      "芙丽芳丝深水",
+      "珂润保湿水"
+    ]
+  },
+  {
+    "product_id": "PROYA_OCEAN_CREAM_01",
+    "brand": "珀莱雅",
+    "series": "水漾芯肌系列",
+    "name": "珀莱雅水漾芯肌透润霜",
+    "category": "面霜",
+    "price": 199,
+    "spec": "50g",
+    "core_ingredients": [
+      "深海巨藻提取物",
+      "神经酰胺",
+      "角鲨烷",
+      "乳木果油"
+    ],
+    "key_effects": [
+      "深层滋润",
+      "修护屏障",
+      "锁水保湿",
+      "舒缓泛红"
+    ],
+    "suitable_skin": [
+      "干皮",
+      "混干皮",
+      "敏感肌"
+    ],
+    "cautions": [
+      "油皮夏季可能偏润"
+    ],
+    "usage": "水乳后取适量涂抹于面部，轻轻按压至吸收",
+    "texture": "乳霜质地，滋润好推开",
+    "rating": 4.5,
+    "review_count": 42000,
+    "best_for": "干皮/混干皮需要深层滋润的用户",
+    "competitors": [
+      "科颜氏高保湿霜",
+      "珂润保湿面霜",
+      "理肤泉B5修复霜"
+    ]
+  },
+  {
+    "product_id": "PROYA_SUNSCREEN_01",
+    "brand": "珀莱雅",
+    "series": "防晒系列",
+    "name": "珀莱雅羽感防晒乳",
+    "category": "防晒",
+    "price": 169,
+    "spec": "50ml",
+    "core_ingredients": [
+      "二氧化钛",
+      "氧化锌",
+      "烟酰胺",
+      "红没药醇"
+    ],
+    "key_effects": [
+      "SPF50+ PA++++",
+      "物理化学双重防晒",
+      "轻薄不泛白",
+      "养肤防晒"
+    ],
+    "suitable_skin": [
+      "所有肤质",
+      "敏感肌"
+    ],
+    "cautions": [
+      "需足量涂抹（一元硬币大小）",
+      "每2-3小时补涂",
+      "卸妆需彻底"
+    ],
+    "usage": "护肤最后一步，取足量均匀涂抹于面部和颈部",
+    "texture": "乳液质地，成膜快，不泛白",
+    "rating": 4.6,
+    "review_count": 150000,
+    "best_for": "日常通勤、户外活动需要高倍防晒的用户",
+    "competitors": [
+      "安耐晒小金瓶",
+      "理肤泉大哥大",
+      "薇诺娜清透防晒"
+    ]
+  },
+  {
+    "product_id": "PROYA_CLEANSER_01",
+    "brand": "珀莱雅",
+    "series": "洁面系列",
+    "name": "珀莱雅氨基酸净颜洁面乳",
+    "category": "洁面",
+    "price": 89,
+    "spec": "100g",
+    "core_ingredients": [
+      "氨基酸表活",
+      "神经酰胺",
+      "泛醇",
+      "甘油"
+    ],
+    "key_effects": [
+      "温和清洁",
+      "不紧绷",
+      "修护屏障",
+      "适合敏感肌"
+    ],
+    "suitable_skin": [
+      "所有肤质",
+      "敏感肌",
+      "干皮"
+    ],
+    "cautions": [
+      "早晚均可使用",
+      "建议搭配起泡网使用"
+    ],
+    "usage": "取适量加水揉搓起泡，轻柔按摩面部后清水洗净",
+    "texture": "膏状质地，泡沫绵密丰富",
+    "rating": 4.5,
+    "review_count": 70000,
+    "best_for": "追求温和清洁、不伤害皮肤屏障的用户",
+    "competitors": [
+      "芙丽芳丝净润洗面霜",
+      "Elta MD氨基酸洁面",
+      "珂润润浸保湿洁颜泡沫"
+    ]
+  },
+  {
+    "product_id": "PROYA_MASK_01",
+    "brand": "珀莱雅",
+    "series": "面膜系列",
+    "name": "珀莱雅双抗面膜2.0",
+    "category": "面膜",
+    "price": 129,
+    "spec": "5片/盒",
+    "core_ingredients": [
+      "麦角硫因",
+      "虾青素",
+      "烟酰胺",
+      "透明质酸"
+    ],
+    "key_effects": [
+      "急救提亮",
+      "抗氧化",
+      "深层补水",
+      "改善暗沉"
+    ],
+    "suitable_skin": [
+      "所有肤质",
+      "熬夜肌",
+      "暗沉肌"
+    ],
+    "cautions": [
+      "建议每周使用2-3次",
+      "敷15-20分钟",
+      "敷后需清洗并正常护肤"
+    ],
+    "usage": "洁面后敷于面部，15-20分钟后取下，按摩剩余精华至吸收",
+    "texture": "天丝膜布，轻薄服帖",
+    "rating": 4.7,
+    "review_count": 180000,
+    "best_for": "熬夜后急救、重要场合前提亮肤色的用户",
+    "competitors": [
+      "SK-II前男友面膜",
+      "欧莱雅玻尿酸面膜",
+      "敷尔佳白膜"
+    ]
+  },
+  {
+    "product_id": "PROYA_FOUNDATION_01",
+    "brand": "珀莱雅",
+    "series": "彩妆系列",
+    "name": "珀莱雅日不落粉底液",
+    "category": "底妆",
+    "price": 169,
+    "spec": "30ml",
+    "core_ingredients": [
+      "烟酰胺",
+      "透明质酸",
+      "维生素E",
+      "控油因子"
+    ],
+    "key_effects": [
+      "持妆12小时",
+      "遮瑕中等",
+      "控油不暗沉",
+      "养肤底妆"
+    ],
+    "suitable_skin": [
+      "混油皮",
+      "油皮"
+    ],
+    "cautions": [
+      "干皮需做好妆前保湿",
+      "建议搭配定妆产品使用"
+    ],
+    "usage": "妆前乳后，取适量点涂于面部，用美妆蛋或粉底刷均匀推开",
+    "texture": "水润质地，延展性好",
+    "rating": 4.4,
+    "review_count": 55000,
+    "best_for": "需要长时间持妆、追求自然妆效的用户",
+    "competitors": [
+      "雅诗兰黛DW",
+      "兰蔻持妆粉底液",
+      "美宝莲fitme"
+    ]
+  }
+]

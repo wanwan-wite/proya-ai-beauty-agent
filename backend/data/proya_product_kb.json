@@ -1,0 +1,290 @@
+[
+  {
+    "id": "PRO-001",
+    "category": "精华",
+    "series": "红宝石系列",
+    "name": "珀莱雅红宝石精华 2.0",
+    "price": 349,
+    "spec": "30ml",
+    "core_ingredients": [
+      "六重胜肽",
+      "超分子维A醇",
+      "麦角硫因",
+      "虾青素"
+    ],
+    "功效": [
+      "抗老淡纹",
+      "紧致提拉",
+      "修护屏障"
+    ],
+    "skin_type": [
+      "混干皮",
+      "混油皮",
+      "中性皮"
+    ],
+    "age_range": "25-40岁",
+    "budget_level": "中高端",
+    "usage": "晚间使用，建立耐受期",
+    "highlights": "珀莱雅明星单品，胜肽+A醇双抗老通路",
+    "shelf_life": "3年",
+    "suitable_for": "有抗初老需求、能接受A醇建立耐受的人群"
+  },
+  {
+    "id": "PRO-002",
+    "category": "面霜",
+    "series": "红宝石系列",
+    "name": "珀莱雅红宝石面霜 2.0",
+    "price": 339,
+    "spec": "50g",
+    "core_ingredients": [
+      "六重胜肽",
+      "山金车花提取物",
+      "麦角硫因"
+    ],
+    "功效": [
+      "抗老紧致",
+      "深层滋润",
+      "修护屏障"
+    ],
+    "skin_type": [
+      "干皮",
+      "混干皮"
+    ],
+    "age_range": "25-45岁",
+    "budget_level": "中高端",
+    "usage": "早晚使用，精华后叠加",
+    "highlights": "胜肽面霜标杆，滋润不油腻",
+    "shelf_life": "3年",
+    "suitable_for": "干皮/混干皮抗老，需要滋润保湿的人群"
+  },
+  {
+    "id": "PRO-003",
+    "category": "眼霜",
+    "series": "红宝石系列",
+    "name": "珀莱雅红宝石眼霜 2.0",
+    "price": 359,
+    "spec": "20g",
+    "core_ingredients": [
+      "六重胜肽",
+      "超分子维A醇",
+      "咖啡因"
+    ],
+    "功效": [
+      "淡纹紧致",
+      "淡化黑眼圈",
+      "消肿"
+    ],
+    "skin_type": [
+      "所有肤质"
+    ],
+    "age_range": "22-40岁",
+    "budget_level": "中高端",
+    "usage": "早晚使用，无名指轻点涂抹",
+    "highlights": "A醇眼霜，针对眼周细纹和黑眼圈",
+    "shelf_life": "3年",
+    "suitable_for": "有眼周细纹、黑眼圈、眼部浮肿困扰的人群"
+  },
+  {
+    "id": "PRO-004",
+    "category": "精华",
+    "series": "双抗系列",
+    "name": "珀莱雅双抗精华 3.0",
+    "price": 329,
+    "spec": "30ml",
+    "core_ingredients": [
+      "麦角硫因",
+      "虾青素",
+      "EUK-134",
+      "VC衍生物"
+    ],
+    "功效": [
+      "抗氧化",
+      "抗糖化",
+      "提亮肤色",
+      "改善暗沉"
+    ],
+    "skin_type": [
+      "所有肤质",
+      "油皮",
+      "混油皮"
+    ],
+    "age_range": "20-35岁",
+    "budget_level": "中端",
+    "usage": "早晚使用，白天需配合防晒",
+    "highlights": "早C晚A中的C，抗氧抗糖双通路",
+    "shelf_life": "3年",
+    "suitable_for": "肤色暗沉、有抗氧抗糖需求、喜欢清爽质地的人群"
+  },
+  {
+    "id": "PRO-005",
+    "category": "水乳套装",
+    "series": "双抗系列",
+    "name": "珀莱雅双抗水乳套装",
+    "price": 399,
+    "spec": "水160ml+乳120ml",
+    "core_ingredients": [
+      "麦角硫因",
+      "虾青素",
+      "烟酰胺"
+    ],
+    "功效": [
+      "抗氧化",
+      "提亮",
+      "保湿"
+    ],
+    "skin_type": [
+      "油皮",
+      "混油皮",
+      "混干皮"
+    ],
+    "age_range": "18-30岁",
+    "budget_level": "中端",
+    "usage": "早晚洁面后使用",
+    "highlights": "入门抗氧套装，性价比高",
+    "shelf_life": "3年",
+    "suitable_for": "学生党/预算有限，想入门抗氧化护肤的人群"
+  },
+  {
+    "id": "PRO-006",
+    "category": "爽肤水",
+    "series": "水漾系列",
+    "name": "珀莱雅水漾透润细肤水",
+    "price": 189,
+    "spec": "150ml",
+    "core_ingredients": [
+      "透明质酸钠",
+      "泛醇",
+      "海藻糖"
+    ],
+    "功效": [
+      "深层补水",
+      "舒缓修护",
+      "平衡水油"
+    ],
+    "skin_type": [
+      "干皮",
+      "混干皮",
+      "敏感肌"
+    ],
+    "age_range": "18-35岁",
+    "budget_level": "平价",
+    "usage": "早晚洁面后，轻拍吸收",
+    "highlights": "基础补水，温和不刺激，敏感肌友好",
+    "shelf_life": "3年",
+    "suitable_for": "敏感肌、需要基础保湿、预算有限的人群"
+  },
+  {
+    "id": "PRO-007",
+    "category": "乳液",
+    "series": "水漾系列",
+    "name": "珀莱雅水漾透润乳液",
+    "price": 199,
+    "spec": "120ml",
+    "core_ingredients": [
+      "神经酰胺",
+      "角鲨烷",
+      "透明质酸钠"
+    ],
+    "功效": [
+      "锁水保湿",
+      "修护屏障",
+      "舒缓"
+    ],
+    "skin_type": [
+      "干皮",
+      "混干皮",
+      "敏感肌"
+    ],
+    "age_range": "18-35岁",
+    "budget_level": "平价",
+    "usage": "水后使用，按压涂抹",
+    "highlights": "修护屏障，锁水不黏腻",
+    "shelf_life": "3年",
+    "suitable_for": "屏障受损、需要修护保湿的人群"
+  },
+  {
+    "id": "PRO-008",
+    "category": "防晒",
+    "series": "独立系列",
+    "name": "珀莱雅云朵防晒 SPF50+ PA++++",
+    "price": 169,
+    "spec": "50ml",
+    "core_ingredients": [
+      "氧化锌",
+      "二氧化钛",
+      "麦角硫因"
+    ],
+    "功效": [
+      "高倍防晒",
+      "物理防晒",
+      "温和不刺激"
+    ],
+    "skin_type": [
+      "敏感肌",
+      "油皮",
+      "混油皮"
+    ],
+    "age_range": "所有年龄",
+    "budget_level": "平价",
+    "usage": "白天最后一步，每2-3小时补涂",
+    "highlights": "纯物理防晒，敏感肌可用，不假白",
+    "shelf_life": "3年",
+    "suitable_for": "敏感肌、孕妇、追求温和防晒的人群"
+  },
+  {
+    "id": "PRO-009",
+    "category": "洁面",
+    "series": "独立系列",
+    "name": "珀莱雅净澈舒颜洁面乳",
+    "price": 89,
+    "spec": "120g",
+    "core_ingredients": [
+      "氨基酸表活",
+      "APG",
+      "泛醇"
+    ],
+    "功效": [
+      "温和清洁",
+      "不紧绷",
+      "保湿"
+    ],
+    "skin_type": [
+      "所有肤质",
+      "敏感肌"
+    ],
+    "age_range": "所有年龄",
+    "budget_level": "平价",
+    "usage": "早晚使用，温水起泡",
+    "highlights": "氨基酸洁面，温和不刺激",
+    "shelf_life": "3年",
+    "suitable_for": "所有肤质日常清洁，敏感肌首选"
+  },
+  {
+    "id": "PRO-010",
+    "category": "面膜",
+    "series": "独立系列",
+    "name": "珀莱雅双抗面膜 2.0",
+    "price": 129,
+    "spec": "5片/盒",
+    "core_ingredients": [
+      "麦角硫因",
+      "虾青素",
+      "烟酰胺",
+      "玻尿酸"
+    ],
+    "功效": [
+      "急救提亮",
+      "抗氧化",
+      "密集补水"
+    ],
+    "skin_type": [
+      "所有肤质"
+    ],
+    "age_range": "18-40岁",
+    "budget_level": "中端",
+    "usage": "每周2-3次，每次15-20分钟",
+    "highlights": "熬夜急救面膜，提亮效果明显",
+    "shelf_life": "3年",
+    "suitable_for": "熬夜后急救、约会前提亮、需要密集护理的人群"
+  }
+]

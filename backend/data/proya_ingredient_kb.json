@@ -1,0 +1,220 @@
+[
+  {
+    "id": "ING-001",
+    "name": "六重胜肽",
+    "category": "抗老成分",
+    "description": "由六种不同胜肽组成的复合抗老成分，包括信号肽、神经递质抑制肽等，能刺激胶原蛋白生成，淡化细纹",
+    "benefits": [
+      "刺激胶原",
+      "淡纹紧致",
+      "修护屏障"
+    ],
+    "risk_level": "低风险",
+    "concentration_range": "0.1%-5%",
+    "suitable_skin": [
+      "所有肤质"
+    ],
+    "notes": "胜肽温和不刺激，敏感肌可用，但见效较慢需持续使用",
+    "common_products": [
+      "红宝石精华",
+      "红宝石面霜",
+      "红宝石眼霜"
+    ]
+  },
+  {
+    "id": "ING-002",
+    "name": "超分子维A醇",
+    "category": "抗老成分",
+    "description": "珀莱雅专利包裹技术处理的视黄醇，降低刺激性同时保持功效，促进细胞更新",
+    "benefits": [
+      "加速代谢",
+      "淡纹",
+      "改善毛孔"
+    ],
+    "risk_level": "中风险（需建立耐受）",
+    "concentration_range": "0.1%-1%",
+    "suitable_skin": [
+      "耐受皮",
+      "混油皮",
+      "混干皮"
+    ],
+    "notes": "需建立耐受期（2-4周），白天必须防晒，孕妇禁用",
+    "common_products": [
+      "红宝石精华",
+      "红宝石眼霜"
+    ]
+  },
+  {
+    "id": "ING-003",
+    "name": "麦角硫因",
+    "category": "抗氧化成分",
+    "description": "天然氨基酸衍生物，强效抗氧化剂，能清除自由基，保护细胞免受氧化损伤",
+    "benefits": [
+      "抗氧化",
+      "抗光老化",
+      "提亮肤色"
+    ],
+    "risk_level": "低风险",
+    "concentration_range": "0.01%-2%",
+    "suitable_skin": [
+      "所有肤质"
+    ],
+    "notes": "温和稳定，白天使用可增强防晒效果",
+    "common_products": [
+      "双抗精华",
+      "红宝石精华",
+      "云朵防晒"
+    ]
+  },
+  {
+    "id": "ING-004",
+    "name": "虾青素",
+    "category": "抗氧化成分",
+    "description": "类胡萝卜素，自然界最强抗氧化剂之一，呈红色，能中和多种自由基",
+    "benefits": [
+      "抗氧化",
+      "抗炎",
+      "改善暗沉"
+    ],
+    "risk_level": "低风险",
+    "concentration_range": "0.01%-1%",
+    "suitable_skin": [
+      "所有肤质"
+    ],
+    "notes": "产品可能呈淡粉色或橙色，这是正常现象",
+    "common_products": [
+      "双抗精华",
+      "双抗面膜",
+      "红宝石精华"
+    ]
+  },
+  {
+    "id": "ING-005",
+    "name": "烟酰胺",
+    "category": "美白提亮成分",
+    "description": "维生素B3衍生物，多功效明星成分，能抑制黑色素转移、修护屏障、控油",
+    "benefits": [
+      "美白提亮",
+      "控油",
+      "修护屏障",
+      "缩小毛孔"
+    ],
+    "risk_level": "低风险",
+    "concentration_range": "2%-10%",
+    "suitable_skin": [
+      "油皮",
+      "混油皮",
+      "所有肤质"
+    ],
+    "notes": "高浓度（>5%）可能有刺激，建议从低浓度开始",
+    "common_products": [
+      "双抗水乳",
+      "双抗面膜"
+    ]
+  },
+  {
+    "id": "ING-006",
+    "name": "透明质酸钠",
+    "category": "保湿成分",
+    "description": "玻尿酸的钠盐形式，强效保湿剂，能吸收自身重量1000倍的水分",
+    "benefits": [
+      "深层补水",
+      "锁水",
+      "充盈肌肤"
+    ],
+    "risk_level": "极低风险",
+    "concentration_range": "0.1%-2%",
+    "suitable_skin": [
+      "所有肤质"
+    ],
+    "notes": "分子量不同渗透深度不同，大分子在表面锁水，小分子深入补水",
+    "common_products": [
+      "水漾细肤水",
+      "水漾乳液",
+      "双抗面膜"
+    ]
+  },
+  {
+    "id": "ING-007",
+    "name": "神经酰胺",
+    "category": "修护成分",
+    "description": "皮肤天然脂质成分，占角质层40%，能修护屏障、减少水分流失",
+    "benefits": [
+      "修护屏障",
+      "锁水",
+      "舒缓敏感"
+    ],
+    "risk_level": "极低风险",
+    "concentration_range": "1%-5%",
+    "suitable_skin": [
+      "敏感肌",
+      "干皮",
+      "屏障受损"
+    ],
+    "notes": "敏感肌和屏障受损肌必备成分，温和安全",
+    "common_products": [
+      "水漾乳液"
+    ]
+  },
+  {
+    "id": "ING-008",
+    "name": "EUK-134",
+    "category": "抗氧化成分",
+    "description": "超氧化物歧化酶和过氧化氢酶的模拟物，能持续清除自由基，抗氧化能力极强",
+    "benefits": [
+      "强效抗氧化",
+      "抗光老化",
+      "保护细胞"
+    ],
+    "risk_level": "低风险",
+    "concentration_range": "0.01%-0.5%",
+    "suitable_skin": [
+      "所有肤质"
+    ],
+    "notes": "价格昂贵，是高端抗氧化产品的标志性成分",
+    "common_products": [
+      "双抗精华 3.0"
+    ]
+  },
+  {
+    "id": "ING-009",
+    "name": "咖啡因",
+    "category": "消肿成分",
+    "description": "能促进微循环，加速水分代谢，有效减轻眼部浮肿和黑眼圈",
+    "benefits": [
+      "消肿",
+      "淡化黑眼圈",
+      "促进循环"
+    ],
+    "risk_level": "低风险",
+    "concentration_range": "0.5%-3%",
+    "suitable_skin": [
+      "所有肤质"
+    ],
+    "notes": "眼霜中常见成分，配合按摩效果更佳",
+    "common_products": [
+      "红宝石眼霜"
+    ]
+  },
+  {
+    "id": "ING-010",
+    "name": "氨基酸表活",
+    "category": "清洁成分",
+    "description": "以氨基酸为基础的温和表面活性剂，pH接近皮肤，清洁力适中不刺激",
+    "benefits": [
+      "温和清洁",
+      "不破坏屏障",
+      "低刺激"
+    ],
+    "risk_level": "极低风险",
+    "concentration_range": "10%-30%",
+    "suitable_skin": [
+      "所有肤质",
+      "敏感肌"
+    ],
+    "notes": "敏感肌首选洁面成分，避免皂基和SLS/SLES",
+    "common_products": [
+      "净澈舒颜洁面乳"
+    ]
+  }
+]

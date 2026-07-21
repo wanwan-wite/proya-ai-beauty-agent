@@ -1,0 +1,398 @@
+[
+  {
+    "ingredient_id": "ING_001",
+    "name": "六重胜肽",
+    "category": "抗老成分",
+    "function": "促进胶原蛋白生成，淡化细纹，紧致肌肤",
+    "safety_level": "安全",
+    "concentration_range": "1%-10%",
+    "suitable_skin": [
+      "所有肤质"
+    ],
+    "cautions": [
+      "无特殊禁忌"
+    ],
+    "common_products": [
+      "珀莱雅红宝石精华2.0",
+      "珀莱雅红宝石眼霜2.0",
+      "珀莱雅红宝石面霜"
+    ],
+    "related_ingredients": [
+      "A醇",
+      "玻色因",
+      "胶原蛋白"
+    ],
+    "description": "由六种不同胜肽组合而成，能够多维度促进胶原蛋白和弹性蛋白生成，是目前抗老领域的明星成分组合"
+  },
+  {
+    "ingredient_id": "ING_002",
+    "name": "超分子维A醇",
+    "category": "抗老成分",
+    "function": "促进细胞更新，淡化细纹，改善毛孔粗大问题",
+    "safety_level": "中等（需建立耐受）",
+    "concentration_range": "0.1%-1%",
+    "suitable_skin": [
+      "耐受皮",
+      "混油皮",
+      "中性皮"
+    ],
+    "cautions": [
+      "敏感肌需建立耐受",
+      "孕妇禁用",
+      "建议夜间使用",
+      "白天需严格防晒"
+    ],
+    "common_products": [
+      "珀莱雅红宝石精华2.0",
+      "珀莱雅红宝石眼霜2.0",
+      "珀莱雅红宝石面霜"
+    ],
+    "related_ingredients": [
+      "胜肽",
+      "烟酰胺",
+      "VC"
+    ],
+    "description": "珀莱雅专利包裹技术，比普通A醇更温和稳定，降低刺激性同时保持功效"
+  },
+  {
+    "ingredient_id": "ING_003",
+    "name": "麦角硫因",
+    "category": "抗氧化成分",
+    "function": "强效抗氧化，清除自由基，保护细胞免受氧化损伤",
+    "safety_level": "安全",
+    "concentration_range": "0.5%-2%",
+    "suitable_skin": [
+      "所有肤质",
+      "暗沉肌",
+      "熬夜肌"
+    ],
+    "cautions": [
+      "无特殊禁忌"
+    ],
+    "common_products": [
+      "珀莱雅双抗精华3.0",
+      "珀莱雅双抗水",
+      "珀莱雅双抗面膜2.0",
+      "珀莱雅红宝石精华2.0"
+    ],
+    "related_ingredients": [
+      "虾青素",
+      "VC",
+      "VE"
+    ],
+    "description": "天然抗氧化剂，抗氧化能力是VE的6000倍，能有效对抗光老化和环境污染"
+  },
+  {
+    "ingredient_id": "ING_004",
+    "name": "虾青素",
+    "category": "抗氧化成分",
+    "function": "超强抗氧化，改善暗沉，提亮肤色",
+    "safety_level": "安全",
+    "concentration_range": "0.01%-0.1%",
+    "suitable_skin": [
+      "所有肤质",
+      "暗沉肌"
+    ],
+    "cautions": [
+      "颜色较深，可能轻微染色"
+    ],
+    "common_products": [
+      "珀莱雅双抗精华3.0",
+      "珀莱雅双抗水",
+      "珀莱雅双抗乳液",
+      "珀莱雅双抗面膜2.0"
+    ],
+    "related_ingredients": [
+      "麦角硫因",
+      "VC",
+      "烟酰胺"
+    ],
+    "description": "从雨生红球藻中提取，抗氧化能力是VC的6000倍，被称为'抗氧化之王'"
+  },
+  {
+    "ingredient_id": "ING_005",
+    "name": "烟酰胺",
+    "category": "美白/修护成分",
+    "function": "抑制黑色素转运，提亮肤色，修护屏障，控油",
+    "safety_level": "安全",
+    "concentration_range": "2%-10%",
+    "suitable_skin": [
+      "所有肤质",
+      "油皮",
+      "暗沉肌"
+    ],
+    "cautions": [
+      "高浓度可能引起不耐受",
+      "建议从低浓度开始"
+    ],
+    "common_products": [
+      "珀莱雅双抗精华3.0",
+      "珀莱雅双抗水",
+      "珀莱雅羽感防晒乳",
+      "珀莱雅日不落粉底液"
+    ],
+    "related_ingredients": [
+      "VC",
+      "熊果苷",
+      "传明酸"
+    ],
+    "description": "维生素B3衍生物，多效成分，兼具美白、控油、修护、抗老等多重功效"
+  },
+  {
+    "ingredient_id": "ING_006",
+    "name": "透明质酸",
+    "category": "保湿成分",
+    "function": "强效保湿，锁水补水，填充细纹",
+    "safety_level": "安全",
+    "concentration_range": "0.1%-2%",
+    "suitable_skin": [
+      "所有肤质",
+      "干皮",
+      "缺水肌"
+    ],
+    "cautions": [
+      "无特殊禁忌"
+    ],
+    "common_products": [
+      "珀莱雅双抗水",
+      "珀莱雅双抗乳液",
+      "珀莱雅水漾芯肌透润水",
+      "珀莱雅双抗面膜2.0"
+    ],
+    "related_ingredients": [
+      "神经酰胺",
+      "泛醇",
+      "甘油"
+    ],
+    "description": "人体天然存在的保湿因子，能吸收自身重量1000倍的水分，是最经典的保湿成分"
+  },
+  {
+    "ingredient_id": "ING_007",
+    "name": "神经酰胺",
+    "category": "修护成分",
+    "function": "修护皮肤屏障，锁水保湿，增强肌肤抵抗力",
+    "safety_level": "安全",
+    "concentration_range": "1%-5%",
+    "suitable_skin": [
+      "所有肤质",
+      "敏感肌",
+      "屏障受损肌"
+    ],
+    "cautions": [
+      "无特殊禁忌"
+    ],
+    "common_products": [
+      "珀莱雅红宝石面霜",
+      "珀莱雅双抗乳液",
+      "珀莱雅水漾芯肌透润霜",
+      "珀莱雅氨基酸净颜洁面乳"
+    ],
+    "related_ingredients": [
+      "胆固醇",
+      "脂肪酸",
+      "角鲨烷"
+    ],
+    "description": "皮肤角质层天然成分，占角质层脂质的50%，是修护屏障的核心成分"
+  },
+  {
+    "ingredient_id": "ING_008",
+    "name": "角鲨烷",
+    "category": "保湿/修护成分",
+    "function": "滋润保湿，修护屏障，抗氧化",
+    "safety_level": "安全",
+    "concentration_range": "1%-10%",
+    "suitable_skin": [
+      "干皮",
+      "混干皮",
+      "敏感肌"
+    ],
+    "cautions": [
+      "油皮夏季可能偏油"
+    ],
+    "common_products": [
+      "珀莱雅红宝石面霜",
+      "珀莱雅双抗乳液",
+      "珀莱雅水漾芯肌透润霜"
+    ],
+    "related_ingredients": [
+      "神经酰胺",
+      "植物油",
+      "胆固醇"
+    ],
+    "description": "与人体皮脂成分相似，亲肤性极佳，能形成保护膜锁住水分"
+  },
+  {
+    "ingredient_id": "ING_009",
+    "name": "咖啡因",
+    "category": "消肿/抗氧化成分",
+    "function": "促进微循环，消除浮肿，淡化黑眼圈",
+    "safety_level": "安全",
+    "concentration_range": "0.5%-3%",
+    "suitable_skin": [
+      "所有肤质",
+      "眼周浮肿",
+      "黑眼圈"
+    ],
+    "cautions": [
+      "避免入眼"
+    ],
+    "common_products": [
+      "珀莱雅红宝石眼霜2.0"
+    ],
+    "related_ingredients": [
+      "维生素K",
+      "肽类",
+      "玻色因"
+    ],
+    "description": "能收缩血管、促进淋巴循环，是改善眼周浮肿和黑眼圈的有效成分"
+  },
+  {
+    "ingredient_id": "ING_010",
+    "name": "玻色因",
+    "category": "抗老成分",
+    "function": "促进糖胺聚糖合成，紧致肌肤，改善细纹",
+    "safety_level": "安全",
+    "concentration_range": "3%-30%",
+    "suitable_skin": [
+      "所有肤质"
+    ],
+    "cautions": [
+      "无特殊禁忌"
+    ],
+    "common_products": [
+      "珀莱雅红宝石眼霜2.0"
+    ],
+    "related_ingredients": [
+      "胜肽",
+      "A醇",
+      "胶原蛋白"
+    ],
+    "description": "欧莱雅专利成分，能刺激真皮层产生更多胶原蛋白和弹性蛋白"
+  },
+  {
+    "ingredient_id": "ING_011",
+    "name": "深海巨藻提取物",
+    "category": "保湿/修护成分",
+    "function": "深层补水，修护受损肌肤，增强肌肤弹性",
+    "safety_level": "安全",
+    "concentration_range": "1%-5%",
+    "suitable_skin": [
+      "所有肤质",
+      "干皮",
+      "敏感肌"
+    ],
+    "cautions": [
+      "无特殊禁忌"
+    ],
+    "common_products": [
+      "珀莱雅水漾芯肌透润水",
+      "珀莱雅水漾芯肌透润霜"
+    ],
+    "related_ingredients": [
+      "透明质酸",
+      "海藻糖",
+      "泛醇"
+    ],
+    "description": "富含矿物质和氨基酸，能深层滋养肌肤，是海蓝之谜的核心成分"
+  },
+  {
+    "ingredient_id": "ING_012",
+    "name": "氨基酸表活",
+    "category": "清洁成分",
+    "function": "温和清洁，不破坏皮脂膜，低刺激",
+    "safety_level": "安全",
+    "concentration_range": "10%-30%",
+    "suitable_skin": [
+      "所有肤质",
+      "敏感肌",
+      "干皮"
+    ],
+    "cautions": [
+      "清洁力较皂基弱，大油皮可能不够"
+    ],
+    "common_products": [
+      "珀莱雅氨基酸净颜洁面乳"
+    ],
+    "related_ingredients": [
+      "APG",
+      "甜菜碱",
+      "皂基"
+    ],
+    "description": "pH值接近人体皮肤，温和不刺激，是目前最推荐的洁面表活类型"
+  },
+  {
+    "ingredient_id": "ING_013",
+    "name": "VC衍生物",
+    "category": "美白/抗氧化成分",
+    "function": "美白提亮，抗氧化，促进胶原蛋白合成",
+    "safety_level": "安全",
+    "concentration_range": "1%-10%",
+    "suitable_skin": [
+      "所有肤质",
+      "暗沉肌",
+      "初老肌"
+    ],
+    "cautions": [
+      "白天使用需配合防晒"
+    ],
+    "common_products": [
+      "珀莱雅双抗精华3.0"
+    ],
+    "related_ingredients": [
+      "烟酰胺",
+      "VE",
+      "阿魏酸"
+    ],
+    "description": "比纯VC更稳定，不易氧化变色，适合日常长期使用"
+  },
+  {
+    "ingredient_id": "ING_014",
+    "name": "肌肽",
+    "category": "抗糖化成分",
+    "function": "抗糖化，保护胶原蛋白，延缓肌肤老化",
+    "safety_level": "安全",
+    "concentration_range": "0.1%-2%",
+    "suitable_skin": [
+      "所有肤质"
+    ],
+    "cautions": [
+      "无特殊禁忌"
+    ],
+    "common_products": [
+      "珀莱雅双抗精华3.0"
+    ],
+    "related_ingredients": [
+      "硫辛酸",
+      "白藜芦醇",
+      "麦角硫因"
+    ],
+    "description": "能替代胶原蛋白与糖分子结合，保护胶原蛋白不被糖化破坏"
+  },
+  {
+    "ingredient_id": "ING_015",
+    "name": "泛醇",
+    "category": "修护/保湿成分",
+    "function": "修护受损肌肤，深层保湿，舒缓泛红",
+    "safety_level": "安全",
+    "concentration_range": "1%-5%",
+    "suitable_skin": [
+      "所有肤质",
+      "敏感肌",
+      "屏障受损肌"
+    ],
+    "cautions": [
+      "无特殊禁忌"
+    ],
+    "common_products": [
+      "珀莱雅水漾芯肌透润水",
+      "珀莱雅水漾芯肌透润霜",
+      "珀莱雅氨基酸净颜洁面乳"
+    ],
+    "related_ingredients": [
+      "神经酰胺",
+      "透明质酸",
+      "尿囊素"
+    ],
+    "description": "维生素B5衍生物，渗透性强，能有效修护受损屏障"
+  }
+]

@@ -1,10 +1,10 @@
 # PROYA AI Beauty Agent 💄🤖
 
-> 珀莱雅智能美妆导购与内容生成系统 | 基于通义千问 + RAG 技术栈
+> 珀莱雅智能美妆导购与内容生成系统 | 基于DeepSeek + RAG 技术栈
 
 ## 🎯 项目简介
 
-本项目是一个面向 C 端消费者的美妆 AI Agent，基于 **Prompt 工程优化**、**RAG 检索增强** 和 **通义千问大模型**，实现三大核心场景：
+本项目是一个面向 C 端消费者的美妆 AI Agent，基于 **Prompt 工程优化**、**RAG 检索增强** 和 **DeepSeek大模型**，实现三大核心场景：
 
 - 💬 **智能导购推荐**：多轮对话 → 精准产品匹配 → 成分解读
 - 💋 **妆容分析设计**：肤质诊断 → 妆容教程 → 产品搭配
@@ -13,7 +13,7 @@
 ## 🏗️ 技术架构
 
 ```
-Vue3 (前端)  <--HTTP-->  FastAPI (后端)  <--API-->  通义千问 (LLM)
+Vue3 (前端)  <--HTTP-->  FastAPI (后端)  <--API-->  DeepSeek (LLM)
                               |
                         Chroma (向量数据库)
                               |
@@ -54,7 +54,7 @@ proya-ai-beauty-agent/
 
 ### 1. 获取 API Key
 
-1. 访问 [阿里云百炼](https://bailian.console.aliyun.com/)
+1. 访问 [DeepSeek](https://platform.deepseek.com/)
 2. 注册账号 → 创建 API Key
 3. 复制 Key 备用
 
